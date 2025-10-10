@@ -30,8 +30,6 @@ function App() {
         setAmount('');
         setDescription('');
         setDateTime('');
-        // console.log('result',json);
-        // getTransaction().then(setTransactions);
       }).catch(()=>{[
         console.log("something went wrong")
       ]});
@@ -44,7 +42,6 @@ function App() {
   balance = balance.toFixed(2);
   const fraction = balance.split('.')[1];
   balance = balance.split('.')[0];
-
 
   return (
     <main>
